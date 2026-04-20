@@ -15,7 +15,7 @@ tracert/
 │   │   ├── App.jsx       # React UI — NASA map + SVG overlay + hop table
 │   │   └── main.jsx
 │   ├── public/
-│   │   └── map.gif       # NASA satellite world map (copy from mytracert/)
+│   │   └── map.gif       # NASA satellite world map
 │   ├── index.html
 │   ├── vite.config.js
 │   ├── package.json
@@ -23,11 +23,6 @@ tracert/
 │   └── Dockerfile
 └── docker-compose.yml
 ```
-
-> **One-time setup:** copy the map image into the frontend public folder before running:
-> ```bash
-> cp ../mytracert/map.gif frontend/public/map.gif
-> ```
 
 ---
 
@@ -67,7 +62,6 @@ docker-compose up --build
 # On your Lightsail instance
 git clone <your-repo>
 cd tracert
-cp ../mytracert/map.gif frontend/public/map.gif   # or transfer the file separately
 docker-compose up -d
 ```
 
